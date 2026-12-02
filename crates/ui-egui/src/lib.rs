@@ -63,6 +63,7 @@ pub mod dialogs_frame_plate;
 pub mod dialogs_gear;
 pub mod dialogs_gear_items;
 pub mod dialogs_gear_links;
+mod dialogs_gear_quick;
 pub mod dialogs_gear_view;
 pub mod dialogs_gusset;
 mod dialogs_hole;
